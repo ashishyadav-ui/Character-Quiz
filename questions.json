@@ -1,0 +1,398 @@
+{
+  "start": "q1",
+
+  "questions": {
+
+    "q1": {
+      "text": "How do you spend your free time?",
+      "options": [
+        {
+          "label": "Reading books",
+          "character": "Hermione Granger",
+          "points": 2,
+          "next": "q2a"
+        },
+        {
+          "label": "Outdoor adventures",
+          "character": "Harry Potter",
+          "points": 2,
+          "next": "q2b"
+        },
+        {
+          "label": "Playing games with friends",
+          "character": "Ron Weasley",
+          "points": 2,
+          "next": "q2c"
+        },
+        {
+          "label": "Creative hobbies",
+          "character": "Luna Lovegood",
+          "points": 2,
+          "next": "q2d"
+        }
+      ]
+    },
+
+    "q2a": {
+  "text": "What subject interests you most?",
+  "options": [
+    {
+      "label": "Science",
+      "character": "Hermione Granger",
+      "points": 3,
+      "next": "q3"
+    },
+    {
+      "label": "History",
+      "character": "Neville Longbottom",
+      "points": 3,
+      "next": "q3"
+    },
+    {
+      "label": "Magic",
+      "character": "Harry Potter",
+      "points": 3,
+      "next": "q3"
+    },
+    {
+      "label": "Art",
+      "character": "Luna Lovegood",
+      "points": 3,
+      "next": "q3"
+    }
+  ]
+},
+    "q2b": {
+      "text": "What motivates you?",
+      "options": [
+        {
+          "label": "Protecting others",
+          "character": "Harry Potter",
+          "points": 3,
+          "next": "q3"
+        },
+        {
+          "label": "Adventure",
+          "character": "Ginny Weasley",
+          "points": 3,
+          "next": "q3"
+        }
+      ]
+    },
+
+    "q2c": {
+      "text": "What matters most?",
+      "options": [
+        {
+          "label": "Friendship",
+          "character": "Ron Weasley",
+          "points": 3,
+          "next": "q3"
+        },
+        {
+          "label": "Family",
+          "character": "Ginny Weasley",
+          "points": 3,
+          "next": "q3"
+        }
+      ]
+    },
+
+    "q2d": {
+      "text": "How do you solve problems?",
+      "options": [
+        {
+          "label": "Think creatively",
+          "character": "Luna Lovegood",
+          "points": 3,
+          "next": "q3"
+        },
+        {
+          "label": "Stay calm",
+          "character": "Neville Longbottom",
+          "points": 3,
+          "next": "q3"
+        }
+      ]
+    },
+
+    "q3": {
+      "text": "Which quality describes you best?",
+      "options": [
+        {
+          "label": "Intelligence",
+          "character": "Hermione Granger",
+          "points": 2,
+          "next": "q4"
+        },
+        {
+          "label": "Bravery",
+          "character": "Harry Potter",
+          "points": 2,
+          "next": "q4"
+        },
+        {
+          "label": "Loyalty",
+          "character": "Ron Weasley",
+          "points": 2,
+          "next": "q4"
+        },
+        {
+          "label": "Creativity",
+          "character": "Luna Lovegood",
+          "points": 2,
+          "next": "q4"
+        }
+      ]
+    },
+
+    "q4": {
+      "text": "What kind of leader are you?",
+      "options": [
+        {
+          "label": "Strategic",
+          "character": "Hermione Granger",
+          "points": 2,
+          "next": "q5"
+        },
+        {
+          "label": "Protective",
+          "character": "Harry Potter",
+          "points": 2,
+          "next": "q5"
+        },
+        {
+          "label": "Supportive",
+          "character": "Ron Weasley",
+          "points": 2,
+          "next": "q5"
+        },
+        {
+          "label": "Inspirational",
+          "character": "Luna Lovegood",
+          "points": 2,
+          "next": "q5"
+        }
+      ]
+    },
+
+    "q5": {
+      "text": "Which place would you visit?",
+      "options": [
+        {
+          "label": "Library",
+          "character": "Hermione Granger",
+          "points": 2,
+          "next": "q6"
+        },
+        {
+          "label": "Mountains",
+          "character": "Harry Potter",
+          "points": 2,
+          "next": "q6"
+        },
+        {
+          "label": "Home",
+          "character": "Ron Weasley",
+          "points": 2,
+          "next": "q6"
+        },
+        {
+          "label": "Art gallery",
+          "character": "Luna Lovegood",
+          "points": 2,
+          "next": "q6"
+        }
+      ]
+    },
+
+    "q6": {
+      "text": "What scares you the most?",
+      "options": [
+        {
+          "label": "Failure",
+          "character": "Neville Longbottom",
+          "points": 2,
+          "next": "q7"
+        },
+        {
+          "label": "Losing friends",
+          "character": "Harry Potter",
+          "points": 2,
+          "next": "q7"
+        },
+        {
+          "label": "Being alone",
+          "character": "Ron Weasley",
+          "points": 2,
+          "next": "q7"
+        },
+        {
+          "label": "Nothing",
+          "character": "Ginny Weasley",
+          "points": 2,
+          "next": "q7"
+        }
+      ]
+    },
+
+    "q7": {
+      "text": "Choose a magical ability.",
+      "options": [
+        {
+          "label": "Knowledge",
+          "character": "Hermione Granger",
+          "points": 3,
+          "next": "q8"
+        },
+        {
+          "label": "Courage",
+          "character": "Harry Potter",
+          "points": 3,
+          "next": "q8"
+        },
+        {
+          "label": "Friendship",
+          "character": "Ron Weasley",
+          "points": 3,
+          "next": "q8"
+        },
+        {
+          "label": "Imagination",
+          "character": "Luna Lovegood",
+          "points": 3,
+          "next": "q8"
+        }
+      ]
+    },
+
+    "q8": {
+      "text": "What is your biggest strength?",
+      "options": [
+        {
+          "label": "Intelligence",
+          "character": "Hermione Granger",
+          "points": 3,
+          "next": "q9"
+        },
+        {
+          "label": "Bravery",
+          "character": "Harry Potter",
+          "points": 3,
+          "next": "q9"
+        },
+        {
+          "label": "Loyalty",
+          "character": "Ron Weasley",
+          "points": 3,
+          "next": "q9"
+        },
+        {
+          "label": "Confidence",
+          "character": "Ginny Weasley",
+          "points": 3,
+          "next": "q9"
+        }
+      ]
+    },
+
+    "q9": {
+      "text": "How do others describe you?",
+      "options": [
+        {
+          "label": "Smart",
+          "character": "Hermione Granger",
+          "points": 2,
+          "next": "q10"
+        },
+        {
+          "label": "Fearless",
+          "character": "Harry Potter",
+          "points": 2,
+          "next": "q10"
+        },
+        {
+          "label": "Funny",
+          "character": "Ron Weasley",
+          "points": 2,
+          "next": "q10"
+        },
+        {
+          "label": "Unique",
+          "character": "Luna Lovegood",
+          "points": 2,
+          "next": "q10"
+        }
+      ]
+    },
+
+    "q10": {
+      "text": "Which word fits you best?",
+      "options": [
+        {
+          "label": "Wise",
+          "character": "Hermione Granger",
+          "points": 3,
+          "next": null
+        },
+        {
+          "label": "Fearless",
+          "character": "Harry Potter",
+          "points": 3,
+          "next": null
+        },
+        {
+          "label": "Faithful",
+          "character": "Ron Weasley",
+          "points": 3,
+          "next": null
+        },
+        {
+          "label": "Unique",
+          "character": "Luna Lovegood",
+          "points": 3,
+          "next": null
+        }
+      ]
+    }
+  },
+
+  "results": {
+
+    "Hermione Granger": {
+      "name": "Hermione Granger",
+      "description": "You are intelligent and hardworking.",
+      "image": "assets/hermione.jpg"
+    },
+
+    "Harry Potter": {
+      "name": "Harry Potter",
+      "description": "You are brave and determined.",
+      "image": "assets/harry.jpg"
+    },
+
+    "Ron Weasley": {
+      "name": "Ron Weasley",
+      "description": "You are loyal and dependable.",
+      "image": "assets/ron.png"
+    },
+
+    "Luna Lovegood": {
+      "name": "Luna Lovegood",
+      "description": "You are creative and unique.",
+      "image": "assets/luna.jpg"
+    },
+
+    "Neville Longbottom": {
+      "name": "Neville Longbottom",
+      "description": "You are quiet but courageous.",
+      "image": "assets/neville.jpg"
+    },
+
+    "Ginny Weasley": {
+      "name": "Ginny Weasley",
+      "description": "You are fearless and confident.",
+      "image": "assets/ginny.jpg"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Which Character Are You?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div id="quiz-container" class="container">
+
+    <h1>Discover Your Inner Character</h1>
+
+<button
+    id="logoutBtn"
+    class="btn">
+
+    Logout
+
+</button>
+
+   <p id="intro">
+    Answer the questions below to see which fictional character matches your personality.
+</p>
+
+<div class="progress">
+    <div id="progress-bar"></div>
+</div>
+
+<p id="counter"></p>
+
+<div id="quiz"></div>
+
+    <div class="buttons">
+        <button id="prev-btn" class="btn" disabled>
+            Previous
+        </button>
+
+        <button id="next-btn" class="btn">
+            Next
+        </button>
+    </div>
+
+    <div id="result-screen" class="hidden">
+        <h2>Your Character</h2>
+
+        <div id="result-card"></div>
+
+        <button id="restart-btn" class="btn">
+            Play Again
+        </button>
+    </div>
+
+</div>
+    <!-- Load the script as a normal script (no type="module") -->
+   <script src="auth.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
